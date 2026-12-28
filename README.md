@@ -18,18 +18,25 @@ and optional environment files.
 
 ## Install
 
-You will need [Claude Code](https://docs.anthropic.com/en/docs/claude-code) and Go
+You will need [Claude Code](https://code.claude.com/docs/en/setup) and [Go](https://go.dev/dl/)
 1.25.10 or newer. Install `cer` with:
 
 ```sh
 go install github.com/GustavPetterssonBjorklund/claude-env-router/cmd/cer@latest
 ```
 
-Make sure your Go bin directory is on your `PATH`, then check the installation:
+Make sure your Go bin directory is on your `PATH`, check if you can use claude environment router with:
 
 ```sh
-cer --help
+which cer
 ```
+> [!NOTE]
+> If you get `command not found: cer`, make sure your Go bin directory is on your `PATH`:
+>
+> ```sh
+> export PATH="$PATH:$(go env GOPATH)/bin"
+> ```
+> To make this permanent, add the export line to your shell configuration file (e.g., ~/.zshrc or ~/.bashrc).
 
 ## Get started: store your API key securely
 
